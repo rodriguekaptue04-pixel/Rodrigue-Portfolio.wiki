@@ -117,3 +117,11 @@ Live website: https://rodriguekaptue04-pixel.github.io/Rodrigue-Portfolio/
 **What it does:** never put a password, bank card or Wi-Fi password in the code. Never use a private-life picture on our website.
 
 **Example for your website:** if GitHub warns you in **Security and quality**, tell The King before you press anything.
+
+## 14. Contact button — done
+
+**Meaning:** a **Contact** button near the top of the website.
+
+**What it does:** a visitor presses **Contact** and goes straight to the **#contact** section at the bottom.
+
+**Example for your website:** Contact button done in commit `9489b46` — “Add Contact button to hero linking to #contact”.
