@@ -126,7 +126,7 @@ Live website: https://rodriguekaptue04-pixel.github.io/Rodrigue-Portfolio/
 
 **Example for your website:** Contact button done in commit `9489b46` — “Add Contact button to hero linking to #contact”.
 
-## 14. Update log
+## 15. Update log
 
 **Meaning:** what we added, and the date.
 
