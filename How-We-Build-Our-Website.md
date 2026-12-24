@@ -92,7 +92,7 @@ Live website: https://rodriguekaptue04-pixel.github.io/Rodrigue-Portfolio/
 
 **What it does:** it shows Rodrigue skills in cards.
 
-**Example for your website:** Team Leader, Cleaning Supervisor, Basketball Trainer, Computer Learner, Organisation, Communication.
+**Example for your website:** Team Leader, Cleaning Supervisor, Basketball Trainer, Computer Learner, Organisation, Communication, French.
 
 ## 11. Contact
 
@@ -100,7 +100,7 @@ Live website: https://rodriguekaptue04-pixel.github.io/Rodrigue-Portfolio/
 
 **What it does:** it shows the contact way at the bottom of the website.
 
-**Example for your website:** a visitor goes to **Contact** to send a message.
+**Example for your website:** a visitor goes to **Contact** to send a message, or presses My LinkedIn: https://www.linkedin.com/in/rodrigue-kaptue-084424240/
 
 ## 12. How we work together
 
@@ -125,3 +125,11 @@ Live website: https://rodriguekaptue04-pixel.github.io/Rodrigue-Portfolio/
 **What it does:** a visitor presses **Contact** and goes straight to the **#contact** section at the bottom.
 
 **Example for your website:** Contact button done in commit `9489b46` — “Add Contact button to hero linking to #contact”.
+
+## 14. Update log
+
+**Meaning:** what we added, and the date.
+
+**What it does:** it helps Rodrigue remember every change on our website.
+
+**Example for your website:** 24 Dec 2026 — added Organisation, Communication and French skills, added My LinkedIn link in Contact, GitHub push done main to main.
